@@ -32,91 +32,11 @@
   <!-- ==================== FUENTES Y ESTILOS ==================== -->
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-
-  <style>
-    @layer base {
-      html, body { margin: 0; padding: 0; }
-      body { overscroll-behavior: none; }
-      main > :first-child { margin-top: 0 !important; }
-      main > :last-child { margin-bottom: 0 !important; }
-    }
-    ::-webkit-scrollbar { display: none; }
-    html { scroll-behavior: smooth; }
-  </style>
+  <link rel="stylesheet" href="../assets/theme.css">
 
   <!-- ==================== CONFIGURACIÓN DE TAILWIND ==================== -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      "darkMode": "class",
-      "theme": {
-        "extend": {
-          "colors": {
-            "on-secondary-container": "#cdd7ff",
-            "secondary": "#b4c5ff",
-            "on-secondary": "#002a78",
-            "on-error": "#690005",
-            "tertiary-container": "#009ada",
-            "surface-container-high": "#222a3d",
-            "surface": "#0b1326",
-            "on-secondary-fixed-variant": "#003ea8",
-            "on-primary-fixed-variant": "#005137",
-            "tertiary-fixed-dim": "#89ceff",
-            "on-secondary-fixed": "#00174b",
-            "outline-variant": "#3d4a42",
-            "surface-tint": "#68dba9",
-            "outline": "#87948b",
-            "primary-fixed": "#85f8c4",
-            "primary-fixed-dim": "#68dba9",
-            "primary": "#68dba9",
-            "tertiary": "#89ceff",
-            "on-primary": "#003825",
-            "on-tertiary-fixed-variant": "#004c6e",
-            "on-surface-variant": "#bccac0",
-            "surface-container-highest": "#2d3449",
-            "inverse-on-surface": "#283044",
-            "secondary-fixed-dim": "#b4c5ff",
-            "background": "#0b1326",
-            "on-tertiary-container": "#002d43",
-            "surface-container-low": "#131b2e",
-            "secondary-fixed": "#dbe1ff",
-            "on-primary-container": "#00311f",
-            "surface-container-lowest": "#060e20",
-            "inverse-surface": "#dae2fd",
-            "on-tertiary": "#00344d",
-            "secondary-container": "#0053db",
-            "surface-bright": "#31394d",
-            "surface-container": "#171f33",
-            "primary-container": "#25a475",
-            "on-tertiary-fixed": "#001e2f",
-            "error": "#ffb4ab",
-            "on-surface": "#dae2fd",
-            "surface-variant": "#2d3449",
-            "on-primary-fixed": "#002114",
-            "inverse-primary": "#006c4a",
-            "surface-dim": "#0b1326",
-            "tertiary-fixed": "#c9e6ff",
-            "on-background": "#dae2fd",
-            "on-error-container": "#ffdad6",
-            "error-container": "#93000a"
-          },
-          "borderRadius": {
-            "DEFAULT": "0.125rem",
-            "lg": "0.25rem",
-            "xl": "0.5rem",
-            "full": "0.75rem"
-          },
-          "fontFamily": {
-            "body-md": ["Geist", "sans-serif"],
-            "headline-md": ["Space Grotesk", "sans-serif"],
-            "display": ["Space Grotesk", "sans-serif"],
-            "headline-lg": ["Space Grotesk", "sans-serif"]
-          }
-        }
-      }
-    };
-  </script>
+  <script src="../assets/tailwind-config.js"></script>
 
   <!-- ==================== DATOS ESTRUCTURADOS (SCHEMA JSON-LD) ==================== -->
   <script type="application/ld+json">
@@ -135,19 +55,23 @@
   </script>
 </head>
 
-<body class="bg-surface font-body-md text-on-surface min-h-screen">
-  <!-- ENCABEZADO CON PROTECCIÓN RESPONSIVA -->
-  <header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high/50">
+<body data-accent="negocio" class="bg-band-abyss font-body-md text-on-surface min-h-screen">
+  <!-- ENCABEZADO UNIFICADO CON PROTECCIÓN RESPONSIVA -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-band-abyss/90 backdrop-blur-xl border-b border-white/[0.08]">
     <div class="h-16 sm:h-20 w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex items-center justify-between gap-3">
       
       <!-- Nombre con contención de texto -->
       <div class="flex-1 min-w-0 pr-2">
-        <a class="flex flex-col text-left group" href="/">
-          <span class="font-bold text-xs sm:text-base md:text-lg text-on-surface tracking-tight truncate group-hover:text-primary transition-colors">
-            Paris Alejandro Ramos de Cervantes
-          </span>
-          <span class="text-[9px] sm:text-xs text-outline uppercase tracking-wider truncate">
-            Líder de Soluciones Tecnológicas Adaptadas
+        <a class="flex flex-col text-left group" href="https://parisramos.github.io/">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span class="font-bold text-sm sm:text-base md:text-lg text-on-surface tracking-tight truncate group-hover:text-secondary transition-colors">
+              <span class="sm:hidden tracking-wider font-extrabold">PARIS RAMOS</span>
+              <span class="hidden sm:inline">Paris Alejandro Ramos de Cervantes</span>
+            </span>
+            <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse shrink-0"></span>
+          </div>
+          <span class="text-[11px] sm:text-xs text-secondary sm:text-outline uppercase tracking-wider truncate">
+            Forward Deployed &amp; Estratega de Datos
           </span>
         </a>
       </div>
@@ -156,22 +80,23 @@
       <nav class="hidden xl:flex items-center gap-4 flex-shrink-0">
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/">Inicio</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/gobierno/">Soluciones Gobierno</a>
-        <a aria-current="page" class="text-primary font-medium text-sm bg-surface-container-high px-3 py-1.5 rounded-lg" href="https://parisramos.github.io/negocio/">Soluciones Negocio</a>
+        <a aria-current="page" class="text-secondary font-medium text-sm bg-white/[0.06] px-3 py-1.5 rounded-lg border border-secondary/25" href="https://parisramos.github.io/negocio/">Soluciones Negocio</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/capacidades/">Stack de Capacidades</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/#contacto">Trayectoria &amp; Contacto</a>
       </nav>
 
       <!-- Botón de acción y menú móvil -->
       <div class="flex items-center gap-2 flex-shrink-0">
-        <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold p-2 sm:px-4 sm:py-2 rounded-lg hover:bg-primary-container transition-all shadow-[0_0_12px_rgba(104,219,169,0.25)]" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer" title="Agendar Diagnóstico (30 min)">
+        <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold p-2 sm:px-4 sm:py-2 rounded-lg hover:bg-primary-container transition-colors shadow-[0_0_12px_rgba(104,219,169,0.25)]" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer" title="Agendar Diagnóstico (30 min)">
           <span class="material-symbols-outlined text-[20px] sm:text-[18px] sm:mr-1.5">calendar_month</span>
           <span class="hidden sm:inline">Agendar Diagnóstico</span>
         </a>
-        <button id="mobile-menu-btn" aria-label="Abrir menú de navegación" class="xl:hidden flex items-center justify-center p-2 rounded-lg bg-surface-container-high text-on-surface hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" class="xl:hidden flex items-center justify-center p-2 rounded-lg bg-surface-container-high text-on-surface hover:text-secondary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
           <span class="material-symbols-outlined text-[22px]">menu</span>
         </button>
       </div>
     </div>
+    <div id="reading-progress" aria-hidden="true"></div>
   </header>
 
   <!-- MENÚ MÓVIL DESPLEGABLE -->
@@ -180,7 +105,7 @@
       <div class="flex flex-col gap-6">
         <div class="flex items-center justify-between pb-4 border-b border-surface-variant/40">
           <span class="font-bold text-sm text-on-surface tracking-tight">Navegación</span>
-          <button id="mobile-menu-close" aria-label="Cerrar menú" class="p-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <button id="mobile-menu-close" type="button" aria-label="Cerrar menú" class="p-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
             <span class="material-symbols-outlined">close</span>
           </button>
         </div>
@@ -211,27 +136,21 @@
     </div>
   </div>
 
-  <main class="w-full pt-16 sm:pt-20 bg-surface min-h-[calc(100vh-20rem)]">
+  <main class="w-full pt-16 sm:pt-20">
     <div class="flex flex-col w-full">
-      <!-- HERO SECTION / COMANDO EJECUTIVO -->
-      <section class="w-full bg-surface-container-lowest py-10 sm:py-16 px-4 sm:px-6 relative overflow-hidden">
-        <div class="absolute -top-24 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
-        
+      <!-- SECCIÓN 01: HERO SECTION / COMANDO EJECUTIVO -->
+      <section id="resumen-negocio" class="band-abyss band-hero-atmosphere w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-8 relative z-10">
-          <!-- Título y Badge -->
+          <!-- Título y Capítulo -->
           <div class="flex flex-col gap-3 max-w-4xl">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-high text-primary text-[10px] sm:text-xs tracking-wider uppercase font-bold">
-                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                SECTOR PRIVADO · E-COMMERCE &amp; RENTABILIDAD OPERATIVA
-              </span>
-              <span class="text-outline text-xs hidden sm:inline">|</span>
-              <span class="text-outline text-xs hidden sm:inline uppercase tracking-wider">Despliegue CDMX &amp; Modelado Cuantitativo</span>
+            <div class="section-chapter">
+              <span class="chapter-num">01</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Sector Privado · E-Commerce &amp; Rentabilidad Operativa</span>
             </div>
 
             <!-- H1 Responsivo -->
-            <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-on-surface tracking-tight leading-tight">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-display text-on-surface tracking-tight leading-tight">
               Estrategia de Negocio, Arquitectura E-Commerce y Automatización de Márgenes
             </h1>
             <p class="text-sm sm:text-base md:text-lg text-on-surface-variant max-w-3xl leading-relaxed">
@@ -242,13 +161,13 @@
           <!-- 4 KPIs Estratégicos -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-2">
             <!-- KPI 1 -->
-            <div class="bg-surface-container p-5 rounded-xl flex flex-col justify-between gap-4 shadow-md border border-surface-container-high/30">
+            <div class="card-elevated p-5 rounded-xl flex flex-col justify-between gap-4">
               <div class="flex items-center justify-between">
                 <span class="text-xs text-outline uppercase tracking-wider">Utilidades Promedio</span>
                 <span class="material-symbols-outlined text-primary text-[20px]">payments</span>
               </div>
               <div>
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight">$250k+ <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight kpi-value">$250k+ <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
                 <p class="text-xs text-primary flex items-center gap-1 mt-1">
                   <span class="material-symbols-outlined text-[15px]">verified</span>
                   Promedio de crecimiento anual del 12% en 3 años consecutivos
@@ -263,13 +182,13 @@
             </div>
 
             <!-- KPI 2 -->
-            <div class="bg-surface-container p-5 rounded-xl flex flex-col justify-between gap-4 shadow-md border border-surface-container-high/30">
+            <div class="card-elevated p-5 rounded-xl flex flex-col justify-between gap-4">
               <div class="flex items-center justify-between">
                 <span class="text-xs text-outline uppercase tracking-wider">Costo de Insumos</span>
                 <span class="material-symbols-outlined text-tertiary text-[20px]">trending_down</span>
               </div>
               <div>
-                <span class="text-2xl sm:text-3xl font-bold text-tertiary block tracking-tight">-35% <span class="text-xs font-normal text-on-surface-variant">Neto</span></span>
+                <span class="text-2xl sm:text-3xl font-bold text-tertiary block tracking-tight kpi-value">-35% <span class="text-xs font-normal text-on-surface-variant">Neto</span></span>
                 <p class="text-xs text-on-surface-variant mt-1">
                   Web Scraping &amp; monitoreo diario a subastas y mayoristas
                 </p>
@@ -283,35 +202,35 @@
             </div>
 
             <!-- KPI 3 -->
-            <div class="bg-surface-container p-5 rounded-xl flex flex-col justify-between gap-4 shadow-md border border-surface-container-high/30">
+            <div class="card-elevated p-5 rounded-xl flex flex-col justify-between gap-4">
               <div class="flex items-center justify-between">
                 <span class="text-xs text-outline uppercase tracking-wider">Margen Bruto</span>
                 <span class="material-symbols-outlined text-primary text-[20px]">donut_large</span>
               </div>
               <div>
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight">48.5%</span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight kpi-value">48.5%</span>
                 <p class="text-xs text-on-surface-variant mt-1">
                   Costeo paramétrico unitario por flor y arreglo artesanal
                 </p>
               </div>
-              <div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden mt-1">
+              <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden mt-1">
                 <div class="bg-primary h-full rounded-full" style="width: 48.5%;"></div>
               </div>
             </div>
 
             <!-- KPI 4 -->
-            <div class="bg-surface-container p-5 rounded-xl flex flex-col justify-between gap-4 shadow-md border border-surface-container-high/30">
+            <div class="card-elevated p-5 rounded-xl flex flex-col justify-between gap-4">
               <div class="flex items-center justify-between">
                 <span class="text-xs text-outline uppercase tracking-wider">Modelado Recompra</span>
                 <span class="material-symbols-outlined text-secondary text-[20px]">auto_graph</span>
               </div>
               <div>
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight">88% <span class="text-xs font-normal text-on-surface-variant">Precisión</span></span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface block tracking-tight kpi-value">88% <span class="text-xs font-normal text-on-surface-variant">Precisión</span></span>
                 <p class="text-xs text-on-surface-variant mt-1">
                   Random Forest predictivo en churn &amp; fechas recurrentes
                 </p>
               </div>
-              <div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden mt-1">
+              <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden mt-1">
                 <div class="bg-secondary h-full rounded-full" style="width: 88%;"></div>
               </div>
             </div>
@@ -319,26 +238,31 @@
         </div>
       </section>
 
-      <!-- CASO CENTRAL: FLORES Y AMORES -->
-      <section class="w-full py-12 sm:py-16 px-4 sm:px-6 bg-surface">
+      <!-- SECCIÓN 02: CASO CENTRAL: FLORES Y AMORES -->
+      <section id="caso-d2c" class="band-slate band-divider w-full py-16 sm:py-24 px-4 sm:px-6">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-10">
+          <div class="section-chapter">
+            <span class="chapter-num">02</span>
+            <span class="chapter-rule"></span>
+            <span class="chapter-label">Caso Emblemático D2C</span>
+          </div>
           
           <!-- Encabezado del Caso de Estudio -->
-          <div class="bg-surface-container-low p-6 sm:p-10 rounded-2xl shadow-xl flex flex-col lg:flex-row justify-between gap-8 border border-surface-container-high/40">
+          <div class="card-elevated p-6 sm:p-10 rounded-2xl flex flex-col lg:flex-row justify-between gap-8">
             <div class="flex flex-col gap-4 max-w-3xl">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="bg-primary/10 text-primary px-3 py-1 rounded text-[11px] font-bold uppercase tracking-wider">Caso Emblemático D2C</span>
-                <span class="bg-surface-container-high text-on-surface px-3 py-1 rounded text-[11px] font-semibold">CDMX &amp; Área Metropolitana</span>
+                <span class="bg-white/[0.06] text-on-surface px-3 py-1 rounded text-[11px] font-semibold">CDMX &amp; Área Metropolitana</span>
                 <span class="bg-secondary/15 text-secondary px-3 py-1 rounded text-[11px] uppercase font-bold">Ventas Reales $250k+ MXN</span>
               </div>
-              <h2 class="text-xl sm:text-3xl font-bold text-on-surface tracking-tight">
+              <h2 class="text-xl sm:text-3xl font-bold font-display text-on-surface tracking-tight">
                 floresyamores.mx — Creación, Operación y Rentabilidad de un E-Commerce de Alta Gama
               </h2>
               <p class="text-xs sm:text-base text-on-surface-variant leading-relaxed">
                 Caso de negocio diseñado e instrumentado de extremo a extremo para brindar autonomía financiera y operativa a un adulto mayor. La intervención integró diseño de marca, desarrollo de proveedores de producto artesanal (cerámica de Talavera y Tonalá), tienda omnicanal y automatización matemática del costeo y aprovisionamiento.
               </p>
               <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a class="inline-flex items-center gap-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-primary-container shadow-md transition-all" href="https://www.floresyamores.mx" rel="noreferrer" target="_blank">
+                <a class="inline-flex items-center gap-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-primary-container shadow-md transition-colors" href="https://www.floresyamores.mx" rel="noreferrer" target="_blank">
                   <span class="material-symbols-outlined text-[18px]">open_in_new</span>
                   Ver Tienda en Vivo: floresyamores.mx
                 </a>
@@ -350,30 +274,30 @@
             </div>
 
             <!-- Métrica Lateral -->
-            <div class="w-full lg:w-80 bg-surface-container p-5 rounded-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="w-full lg:w-80 card-subtle p-5 rounded-xl flex flex-col justify-between gap-6">
               <div>
                 <span class="text-xs text-outline uppercase tracking-wider block mb-1">Diagnóstico de Impacto</span>
                 <span class="text-base sm:text-lg font-bold text-on-surface block">Independencia Operativa</span>
                 <p class="text-xs text-on-surface-variant mt-1">Reducción del 90% en fricción manual para administración de inventario, ruteo y precios dinámicos.</p>
               </div>
-              <div class="grid grid-cols-2 gap-4 pt-2 border-t border-surface-variant/40">
+              <div class="grid grid-cols-2 gap-4 pt-2 border-t border-white/[0.08]">
                 <div>
                   <span class="text-xs text-outline block">Ticket Medio</span>
-                  <span class="text-lg sm:text-xl font-bold text-primary">$2,100 MXN</span>
+                  <span class="text-lg sm:text-xl font-bold text-primary kpi-value">$2,100 MXN</span>
                 </div>
                 <div>
                   <span class="text-xs text-outline block">Merma</span>
-                  <span class="text-lg sm:text-xl font-bold text-tertiary">&lt; 6.0%</span>
+                  <span class="text-lg sm:text-xl font-bold text-tertiary kpi-value">&lt; 6.0%</span>
                 </div>
               </div>
             </div>
-          </div
+          </div>
 
           <!-- Tríada de Pilares de Solución -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="bg-surface-container p-6 rounded-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="card-elevated p-6 rounded-xl flex flex-col justify-between gap-6">
               <div class="flex flex-col gap-3">
-                <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+                <div class="w-10 h-10 rounded-lg bg-white/[0.06] flex items-center justify-center text-primary">
                   <span class="material-symbols-outlined text-[24px]">storefront</span>
                 </div>
                 <div>
@@ -384,16 +308,16 @@
                   Plataforma optimizada en Wix con pasarelas transaccionales seguras (Stripe / Mercado Pago). Ruteo logístico por cuadrantes en CDMX y segmentación por ocasión.
                 </p>
               </div>
-              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-surface-variant/30">
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Stripe API</span>
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Mercado Pago</span>
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Logística CDMX</span>
+              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-white/[0.07]">
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Stripe API</span>
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Mercado Pago</span>
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Logística CDMX</span>
               </div>
             </div>
 
-            <div class="bg-surface-container p-6 rounded-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="card-elevated p-6 rounded-xl flex flex-col justify-between gap-6">
               <div class="flex flex-col gap-3">
-                <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-tertiary">
+                <div class="w-10 h-10 rounded-lg bg-white/[0.06] flex items-center justify-center text-tertiary">
                   <span class="material-symbols-outlined text-[24px]">terminal</span>
                 </div>
                 <div>
@@ -404,16 +328,16 @@
                   Bot en Python (Selenium + Scrapy) programado a las 04:00 AM para extraer cotizaciones de subastas en Central de Abasto e invernaderos. 25% de ahorro neto en compras.
                 </p>
               </div>
-              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-surface-variant/30">
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Python 3.11</span>
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Selenium</span>
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Cron Jobs</span>
+              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-white/[0.07]">
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Python 3.11</span>
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Selenium</span>
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Cron Jobs</span>
               </div>
             </div>
 
-            <div class="bg-surface-container p-6 rounded-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="card-elevated p-6 rounded-xl flex flex-col justify-between gap-6">
               <div class="flex flex-col gap-3">
-                <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+                <div class="w-10 h-10 rounded-lg bg-white/[0.06] flex items-center justify-center text-secondary">
                   <span class="material-symbols-outlined text-[24px]">query_stats</span>
                 </div>
                 <div>
@@ -424,9 +348,9 @@
                   Fórmula paramétrica de margen: absorción de merma biológica, follaje, flor base, empaque de lujo y transporte. Blindaje de rentabilidad en picos hiper-estacionales.
                 </p>
               </div>
-              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-surface-variant/30">
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Margen 48.5%</span>
-                <span class="text-[11px] text-outline px-2 py-0.5 bg-surface-container-lowest rounded">Precios Dinámicos</span>
+              <div class="flex flex-wrap gap-1.5 pt-2 border-t border-white/[0.07]">
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Margen 48.5%</span>
+                <span class="text-[11px] text-outline px-2 py-0.5 bg-band-abyss/70 rounded">Precios Dinámicos</span>
               </div>
             </div>
           </div>
@@ -443,10 +367,10 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <!-- Producto 1 -->
-              <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-md flex flex-col group border border-surface-container-high/30">
-                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-surface-container-lowest">
+              <div class="card-elevated rounded-xl overflow-hidden flex flex-col group">
+                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-band-abyss">
                   <img alt="Roseyra - 50 Rosas en Florero de Talavera" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="../assets/arreglo de 100 rosas rojas roseyra.avif"/>
-                  <div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded text-primary text-[10px] font-bold uppercase">
+                  <div class="absolute top-3 left-3 bg-band-abyss/85 backdrop-blur-md px-2.5 py-1 rounded text-primary text-[10px] font-bold uppercase">
                     SKU Alta Gama · Talavera
                   </div>
                 </div>
@@ -455,18 +379,18 @@
                     <h4 class="text-base font-bold text-on-surface">Roseyra — Fragilidad &amp; Cobertura</h4>
                     <p class="text-xs text-on-surface-variant mt-1">50 Rosas montadas en Talavera poblana. Algoritmo de absorción para transporte de piezas artesanales con 0% rotura.</p>
                   </div>
-                  <div class="flex items-center justify-between pt-2 border-t border-surface-variant/30">
-                    <span class="text-base sm:text-lg font-bold text-primary">Margen 54.2% <span class="text-[10px] text-outline font-normal">($4,000 PVR)</span></span>
-                    <span class="text-[10px] text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded font-semibold">Embalaje Protegido</span>
+                  <div class="flex items-center justify-between pt-2 border-t border-white/[0.07]">
+                    <span class="text-base sm:text-lg font-bold text-primary kpi-value">Margen 54.2% <span class="text-[10px] text-outline font-normal">($4,000 PVR)</span></span>
+                    <span class="text-[10px] text-on-surface-variant bg-white/[0.06] px-2 py-0.5 rounded font-semibold">Embalaje Protegido</span>
                   </div>
                 </div>
               </div>
 
               <!-- Producto 2 -->
-              <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-md flex flex-col group border border-surface-container-high/30">
-                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-surface-container-lowest">
+              <div class="card-elevated rounded-xl overflow-hidden flex flex-col group">
+                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-band-abyss">
                   <img alt="Valentina - Caja Artesanal de Rosas Red Velvet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="../assets/valentina_caja de rosas y flores premium.avif"/>
-                  <div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded text-secondary text-[10px] font-bold uppercase">
+                  <div class="absolute top-3 left-3 bg-band-abyss/85 backdrop-blur-md px-2.5 py-1 rounded text-secondary text-[10px] font-bold uppercase">
                     SKU Volatilidad · San Valentín
                   </div>
                 </div>
@@ -475,18 +399,18 @@
                     <h4 class="text-base font-bold text-on-surface">Valentina — Hedging de Inflación</h4>
                     <p class="text-xs text-on-surface-variant mt-1">Composición floral con hedging de compra anticipada para contrarrestar la inflación de rosas rojas en picos de alta demanda.</p>
                   </div>
-                  <div class="flex items-center justify-between pt-2 border-t border-surface-variant/30">
-                    <span class="text-base sm:text-lg font-bold text-primary">Margen 48.0% <span class="text-[10px] text-outline font-normal">($2,600 PVR)</span></span>
-                    <span class="text-[10px] text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded font-semibold">Hedging Activo</span>
+                  <div class="flex items-center justify-between pt-2 border-t border-white/[0.07]">
+                    <span class="text-base sm:text-lg font-bold text-primary kpi-value">Margen 48.0% <span class="text-[10px] text-outline font-normal">($2,600 PVR)</span></span>
+                    <span class="text-[10px] text-on-surface-variant bg-white/[0.06] px-2 py-0.5 rounded font-semibold">Hedging Activo</span>
                   </div>
                 </div>
               </div>
 
               <!-- Producto 3 (Insignia B2B) -->
-              <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-md flex flex-col group border border-surface-container-high/30">
-                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-surface-container-lowest">
+              <div class="card-elevated rounded-xl overflow-hidden flex flex-col group">
+                <div class="relative w-full h-56 sm:h-64 overflow-hidden bg-band-abyss">
                   <img alt="Colección Reserva - 12 Rosas y Vino Tinto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="../assets/diseño de rosas sobre botella de vino.avif"/>
-                  <div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded text-secondary text-[10px] font-bold uppercase">
+                  <div class="absolute top-3 left-3 bg-band-abyss/85 backdrop-blur-md px-2.5 py-1 rounded text-secondary text-[10px] font-bold uppercase">
                     SKU Maridaje &amp; Fiscal B2B
                   </div>
                 </div>
@@ -495,19 +419,19 @@
                     <h4 class="text-base font-bold text-on-surface">Colección Reserva — Facturación B2B</h4>
                     <p class="text-xs text-on-surface-variant mt-1">Maridaje con vinos de guarda, automatización de CFDI 4.0 con desglose normativo de IEPS e IVA para cuentas corporativas.</p>
                   </div>
-                  <div class="flex items-center justify-between pt-2 border-t border-surface-variant/30">
-                    <span class="text-base sm:text-lg font-bold text-primary">Margen 46.8% <span class="text-[10px] text-outline font-normal">($1,700 PVR)</span></span>
-                    <span class="text-[10px] text-on-surface-variant bg-surface-container-high px-2 py-0.5 rounded font-semibold">CFDI 4.0 B2B</span>
+                  <div class="flex items-center justify-between pt-2 border-t border-white/[0.07]">
+                    <span class="text-base sm:text-lg font-bold text-primary kpi-value">Margen 46.8% <span class="text-[10px] text-outline font-normal">($1,700 PVR)</span></span>
+                    <span class="text-[10px] text-on-surface-variant bg-white/[0.06] px-2 py-0.5 rounded font-semibold">CFDI 4.0 B2B</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Banner panorámico de temporada -->
-            <div class="w-full rounded-2xl overflow-hidden relative shadow-lg bg-surface-container-lowest mt-4 border border-surface-container-high/30">
+            <div class="w-full rounded-2xl overflow-hidden relative card-elevated mt-2">
               <div class="relative h-48 sm:h-64 w-full">
                 <img alt="Colección de Flores Amarillas floresyamores.mx" class="w-full h-full object-cover opacity-60" src="../assets/coleccion de flores amarillas.avif"/>
-                <div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/80 to-transparent flex items-center p-6 sm:p-10">
+                <div class="absolute inset-0 bg-gradient-to-r from-band-abyss via-band-abyss/80 to-transparent flex items-center p-6 sm:p-10">
                   <div class="flex flex-col gap-2 max-w-xl">
                     <span class="text-primary text-[10px] sm:text-xs uppercase tracking-widest font-bold">Campaña Estacional 21 de Septiembre</span>
                     <h4 class="text-lg sm:text-2xl font-bold text-on-surface">Optimización de Inventario en Fechas Pico</h4>
@@ -522,12 +446,16 @@
         </div>
       </section>
 
-      <!-- PIPELINE DE WEB SCRAPING -->
-      <section class="w-full py-12 sm:py-16 px-4 sm:px-6 bg-surface-container-lowest border-t border-surface-container-high/40">
+      <!-- SECCIÓN 03: PIPELINE DE WEB SCRAPING -->
+      <section id="pipeline-scraping" class="band-abyss band-divider w-full py-16 sm:py-24 px-4 sm:px-6">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-8">
           <div class="flex flex-col gap-2 max-w-3xl">
-            <span class="text-tertiary text-xs uppercase font-bold tracking-wider">Infraestructura de Datos Aplicada</span>
-            <h2 class="text-xl sm:text-3xl font-bold text-on-surface tracking-tight">
+            <div class="section-chapter">
+              <span class="chapter-num">03</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Infraestructura de Datos Aplicada</span>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold font-display text-on-surface tracking-tight">
               Pipeline de Web Scraping &amp; Arbitraje de Costos de Insumos
             </h2>
             <p class="text-xs sm:text-base text-on-surface-variant">
@@ -535,7 +463,7 @@
             </p>
           </div>
 
-          <div class="bg-surface-container p-6 sm:p-10 rounded-2xl shadow-xl flex flex-col gap-8 border border-surface-container-high/30">
+          <div class="card-elevated p-6 sm:p-10 rounded-2xl flex flex-col gap-8">
             <div>
               <span class="text-xs text-outline uppercase tracking-wider block">Flujo de Ejecución y Arbitraje</span>
               <h3 class="text-base sm:text-lg font-bold text-on-surface mt-1">Arquitectura del Ciclo Diario de Extracción a Catálogo</h3>
@@ -543,7 +471,7 @@
 
             <!-- Pasos del Pipeline -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              <div class="bg-surface-container-high p-4 rounded-xl flex flex-col gap-2 border border-surface-container-highest/50">
+              <div class="card-subtle p-4 rounded-xl flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                   <span class="w-7 h-7 rounded-full bg-tertiary/20 text-tertiary text-xs font-bold flex items-center justify-center">1</span>
                   <span class="material-symbols-outlined text-tertiary text-[18px]">alarm</span>
@@ -554,7 +482,7 @@
                 </p>
               </div>
 
-              <div class="bg-surface-container-high p-4 rounded-xl flex flex-col gap-2 border border-surface-container-highest/50">
+              <div class="card-subtle p-4 rounded-xl flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                   <span class="w-7 h-7 rounded-full bg-primary/20 text-primary text-xs font-bold flex items-center justify-center">2</span>
                   <span class="material-symbols-outlined text-primary text-[18px]">table_chart</span>
@@ -565,7 +493,7 @@
                 </p>
               </div>
 
-              <div class="bg-surface-container-high p-4 rounded-xl flex flex-col gap-2 border border-surface-container-highest/50">
+              <div class="card-subtle p-4 rounded-xl flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                   <span class="w-7 h-7 rounded-full bg-secondary/20 text-secondary text-xs font-bold flex items-center justify-center">3</span>
                   <span class="material-symbols-outlined text-secondary text-[18px]">calculate</span>
@@ -576,7 +504,7 @@
                 </p>
               </div>
 
-              <div class="bg-surface-container-high p-4 rounded-xl flex flex-col gap-2 border border-surface-container-highest/50">
+              <div class="card-subtle p-4 rounded-xl flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                   <span class="w-7 h-7 rounded-full bg-primary/20 text-primary text-xs font-bold flex items-center justify-center">4</span>
                   <span class="material-symbols-outlined text-primary text-[18px]">notifications_active</span>
@@ -589,8 +517,8 @@
             </div>
 
             <!-- Log Terminal -->
-            <div class="bg-surface-container-lowest p-4 rounded-xl text-xs text-on-surface-variant flex flex-col gap-1.5 overflow-x-auto shadow-inner border border-surface-container-high/40 font-mono">
-              <div class="flex items-center justify-between pb-1 border-b border-surface-variant/30 text-[10px] text-outline">
+            <div class="bg-[#04070f] p-4 rounded-xl text-xs text-on-surface-variant flex flex-col gap-1.5 overflow-x-auto shadow-inner border border-white/[0.06] font-mono">
+              <div class="flex items-center justify-between pb-1 border-b border-white/[0.06] text-[10px] text-outline">
                 <span>PIPELINE LOG MONITOR — STALL_ID: MX-CDMX-0400</span>
                 <span class="text-primary flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>ACTIVE · CRON SCHEDULED</span>
               </div>
@@ -604,12 +532,16 @@
         </div>
       </section>
 
-      <!-- ANALÍTICA PREDICTIVA DE RECOMPRA -->
-      <section class="w-full py-12 sm:py-16 px-4 sm:px-6 bg-surface">
+      <!-- SECCIÓN 04: ANALÍTICA PREDICTIVA DE RECOMPRA -->
+      <section id="ciencia-datos" class="band-slate band-divider w-full py-16 sm:py-24 px-4 sm:px-6">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-8">
           <div class="flex flex-col gap-2 max-w-3xl">
-            <span class="text-secondary text-xs uppercase font-bold tracking-wider">Ingeniería Financiera &amp; Modelado</span>
-            <h2 class="text-xl sm:text-3xl font-bold text-on-surface tracking-tight">
+            <div class="section-chapter">
+              <span class="chapter-num">04</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Ingeniería Financiera &amp; Modelado</span>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold font-display text-on-surface tracking-tight">
               Ciencia de Datos &amp; Analítica Predictiva de Recompra (LTV)
             </h2>
             <p class="text-xs sm:text-base text-on-surface-variant">
@@ -619,32 +551,32 @@
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             <!-- Machine Learning Box -->
-            <div class="lg:col-span-7 bg-surface-container p-6 sm:p-8 rounded-2xl shadow-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="lg:col-span-7 card-elevated p-6 sm:p-8 rounded-2xl flex flex-col justify-between gap-6">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between">
                   <span class="text-xs text-primary uppercase font-bold tracking-wider">Algoritmo Supervisado</span>
-                  <span class="bg-surface-container-high text-primary text-[10px] px-2.5 py-1 rounded font-mono">Scikit-Learn · XGBoost</span>
+                  <span class="bg-white/[0.06] text-primary text-[10px] px-2.5 py-1 rounded font-mono">Scikit-Learn · XGBoost</span>
                 </div>
                 <h3 class="text-lg sm:text-xl font-bold text-on-surface">Predicción de Recurrencia Anual y Churn</h3>
                 <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
                   Entrenamiento de modelos con variables temporales, ticket histórico, tipología de destinatario y recurrencia de hitos personales. El clasificador anticipa la intención de compra con 14 días de holgura.
                 </p>
                 <div class="grid grid-cols-3 gap-3 pt-2">
-                  <div class="bg-surface-container-high p-3 rounded-lg flex flex-col text-center sm:text-left">
+                  <div class="card-subtle p-3 rounded-lg flex flex-col text-center sm:text-left">
                     <span class="text-[10px] text-outline">Precisión</span>
-                    <span class="text-base sm:text-xl font-bold text-primary">88.2%</span>
+                    <span class="text-base sm:text-xl font-bold text-primary kpi-value">88.2%</span>
                   </div>
-                  <div class="bg-surface-container-high p-3 rounded-lg flex flex-col text-center sm:text-left">
+                  <div class="card-subtle p-3 rounded-lg flex flex-col text-center sm:text-left">
                     <span class="text-[10px] text-outline">AUC-ROC</span>
-                    <span class="text-base sm:text-xl font-bold text-tertiary">0.91</span>
+                    <span class="text-base sm:text-xl font-bold text-tertiary kpi-value">0.91</span>
                   </div>
-                  <div class="bg-surface-container-high p-3 rounded-lg flex flex-col text-center sm:text-left">
+                  <div class="card-subtle p-3 rounded-lg flex flex-col text-center sm:text-left">
                     <span class="text-[10px] text-outline">Lead Time</span>
-                    <span class="text-base sm:text-xl font-bold text-on-surface">14 días</span>
+                    <span class="text-base sm:text-xl font-bold text-on-surface kpi-value">14 días</span>
                   </div>
                 </div>
               </div>
-              <div class="p-3 bg-surface-container-lowest rounded-lg flex items-center gap-3 border border-surface-container-high/40">
+              <div class="p-3 bg-band-abyss/70 rounded-lg flex items-center gap-3">
                 <span class="material-symbols-outlined text-primary text-[22px] flex-shrink-0">psychology</span>
                 <p class="text-xs text-on-surface-variant">
                   Dispara flujos automáticos vía WhatsApp Business API, incrementando la conversión sobre clientes recurrentes al 31.4%.
@@ -653,11 +585,11 @@
             </div>
 
             <!-- RFM Matrix Box -->
-            <div class="lg:col-span-5 bg-surface-container p-6 sm:p-8 rounded-2xl shadow-xl flex flex-col justify-between gap-6 border border-surface-container-high/30">
+            <div class="lg:col-span-5 card-elevated p-6 sm:p-8 rounded-2xl flex flex-col justify-between gap-6">
               <div class="flex flex-col gap-4">
                 <div class="flex items-center justify-between">
                   <span class="text-xs text-secondary uppercase font-bold tracking-wider">Segmentación RFM</span>
-                  <span class="bg-surface-container-high text-secondary text-[10px] px-2.5 py-1 rounded font-bold">ROI 4.2x</span>
+                  <span class="bg-white/[0.06] text-secondary text-[10px] px-2.5 py-1 rounded font-bold kpi-value">ROI 4.2x</span>
                 </div>
                 <h3 class="text-lg sm:text-xl font-bold text-on-surface">Campañas de Retención &amp; LTV</h3>
                 <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
@@ -667,50 +599,49 @@
                   <div>
                     <div class="flex justify-between text-on-surface pb-1">
                       <span>Champions (Ticket &gt; $3k)</span>
-                      <span class="text-primary font-bold">24% Base</span>
+                      <span class="text-primary font-bold kpi-value">24% Base</span>
                     </div>
-                    <div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+                    <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden">
                       <div class="bg-primary h-full rounded-full" style="width: 24%;"></div>
                     </div>
                   </div>
                   <div>
                     <div class="flex justify-between text-on-surface pb-1">
                       <span>Loyal Recurring (Aniversarios)</span>
-                      <span class="text-secondary font-bold">46% Base</span>
+                      <span class="text-secondary font-bold kpi-value">46% Base</span>
                     </div>
-                    <div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+                    <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden">
                       <div class="bg-secondary h-full rounded-full" style="width: 46%;"></div>
                     </div>
                   </div>
                   <div>
                     <div class="flex justify-between text-on-surface pb-1">
                       <span>At Risk / Win-back</span>
-                      <span class="text-tertiary font-bold">30% Base</span>
+                      <span class="text-tertiary font-bold kpi-value">30% Base</span>
                     </div>
-                    <div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden">
+                    <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden">
                       <div class="bg-tertiary h-full rounded-full" style="width: 30%;"></div>
                     </div>
                   </div>
                 </div>
               </div>
-              <div class="p-3 bg-surface-container-lowest rounded-lg flex items-center justify-between text-xs text-on-surface border border-surface-container-high/40">
+              <div class="p-3 bg-band-abyss/70 rounded-lg flex items-center justify-between text-xs text-on-surface">
                 <span class="text-outline">Costo Adquisición (CAC)</span>
-                <span class="text-primary font-bold">-64% vs Google Ads</span>
+                <span class="text-primary font-bold kpi-value">-64% vs Google Ads</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- SECCIÓN SOLUCIONES B2B PARA EL SECTOR PRIVADO -->
-      <section class="w-full py-12 sm:py-20 px-4 sm:px-6 bg-surface-container-low border-t border-surface-container-high/40 relative overflow-hidden">
-        <div class="absolute top-0 right-1/3 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
-
+      <!-- SECCIÓN 05: SOLUCIONES B2B PARA EL SECTOR PRIVADO -->
+      <section id="soluciones-b2b" class="band-elevated band-divider w-full py-16 sm:py-24 px-4 sm:px-6 overflow-hidden">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-10 relative z-10">
           <div class="flex flex-col gap-3 max-w-3xl">
-            <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full w-fit">
-              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              <span class="text-[10px] sm:text-xs text-primary font-bold uppercase tracking-widest">Consultoría &amp; Arquitectura Corporativa</span>
+            <div class="section-chapter">
+              <span class="chapter-num">05</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Consultoría &amp; Arquitectura Corporativa</span>
             </div>
             <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-on-surface tracking-tight leading-tight">
               Soluciones Tecnológicas para Empresas Privadas
@@ -722,9 +653,9 @@
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <!-- Solución B2B 1 -->
-            <div class="bg-surface-container p-6 rounded-2xl flex flex-col justify-between gap-6 border border-surface-container-high/40 shadow-lg group hover:border-primary/40 transition-all duration-300">
+            <div class="card-elevated p-6 rounded-2xl flex flex-col justify-between gap-6 group hover:border-primary/40 transition-colors duration-300">
               <div class="flex flex-col gap-3">
-                <div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                <div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
                   <span class="material-symbols-outlined text-[26px]">terminal</span>
                 </div>
                 <div>
@@ -735,17 +666,17 @@
                   Pipelines automatizados en Python (Selenium/Scrapy) para vigilar inventarios, tarifas y subastas de proveedores en tiempo real, erradicando compras a sobreprecio y protegiendo márgenes comerciales.
                 </p>
               </div>
-              <div class="pt-3 border-t border-surface-variant/30 flex flex-wrap gap-1.5">
-                <span class="text-[11px] text-primary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Python ETL</span>
-                <span class="text-[11px] text-primary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Alertas Telegram</span>
-                <span class="text-[11px] text-primary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Monitoreo 24/7</span>
+              <div class="pt-3 border-t border-white/[0.07] flex flex-wrap gap-1.5">
+                <span class="text-[11px] text-primary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Python ETL</span>
+                <span class="text-[11px] text-primary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Alertas Telegram</span>
+                <span class="text-[11px] text-primary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Monitoreo 24/7</span>
               </div>
             </div>
 
             <!-- Solución B2B 2 -->
-            <div class="bg-surface-container p-6 rounded-2xl flex flex-col justify-between gap-6 border border-surface-container-high/40 shadow-lg group hover:border-secondary/40 transition-all duration-300">
+            <div class="card-elevated p-6 rounded-2xl flex flex-col justify-between gap-6 group hover:border-secondary/40 transition-colors duration-300">
               <div class="flex flex-col gap-3">
-                <div class="w-12 h-12 rounded-xl bg-secondary/10 border border-secondary/20 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+                <div class="w-12 h-12 rounded-xl bg-secondary/10 border border-secondary/20 flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
                   <span class="material-symbols-outlined text-[26px]">receipt_long</span>
                 </div>
                 <div>
@@ -756,17 +687,17 @@
                   Motores de validación tributaria CFDI 4.0 con desglose estricto de retenciones, IEPS e IVA. Conciliación bancaria automatizada vs XMLs emitida y recibida sin riesgo de discrepancia fiscal.
                 </p>
               </div>
-              <div class="pt-3 border-t border-surface-variant/30 flex flex-wrap gap-1.5">
-                <span class="text-[11px] text-secondary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">CFDI 4.0 Engine</span>
-                <span class="text-[11px] text-secondary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Anexo 20 SAT</span>
-                <span class="text-[11px] text-secondary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Rollup Inmutable</span>
+              <div class="pt-3 border-t border-white/[0.07] flex flex-wrap gap-1.5">
+                <span class="text-[11px] text-secondary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">CFDI 4.0 Engine</span>
+                <span class="text-[11px] text-secondary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Anexo 20 SAT</span>
+                <span class="text-[11px] text-secondary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Rollup Inmutable</span>
               </div>
             </div>
 
             <!-- Solución B2B 3 -->
-            <div class="bg-surface-container p-6 rounded-2xl flex flex-col justify-between gap-6 border border-surface-container-high/40 shadow-lg group hover:border-tertiary/40 transition-all duration-300">
+            <div class="card-elevated p-6 rounded-2xl flex flex-col justify-between gap-6 group hover:border-tertiary/40 transition-colors duration-300">
               <div class="flex flex-col gap-3">
-                <div class="w-12 h-12 rounded-xl bg-tertiary/10 border border-tertiary/20 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+                <div class="w-12 h-12 rounded-xl bg-tertiary/10 border border-tertiary/20 flex items-center justify-center text-tertiary group-hover:scale-105 transition-transform">
                   <span class="material-symbols-outlined text-[26px]">dns</span>
                 </div>
                 <div>
@@ -777,36 +708,40 @@
                   Desarrollo de portales transaccionales y herramientas operativas en Django/PostgreSQL con pasarelas de pago (Stripe/Mercado Pago), control de accesos RBAC y alta disponibilidad en la nube.
                 </p>
               </div>
-              <div class="pt-3 border-t border-surface-variant/30 flex flex-wrap gap-1.5">
-                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Django Backend</span>
-                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">PostgreSQL HA</span>
-                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-surface-container-lowest rounded font-mono">Stripe API</span>
+              <div class="pt-3 border-t border-white/[0.07] flex flex-wrap gap-1.5">
+                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Django Backend</span>
+                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">PostgreSQL HA</span>
+                <span class="text-[11px] text-tertiary px-2.5 py-1 bg-band-abyss/70 rounded font-mono">Stripe API</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- TABLA COMPARATIVA -->
-      <section class="w-full py-12 sm:py-16 px-4 sm:px-6 bg-surface-container-lowest border-t border-surface-container-high/40">
+      <!-- SECCIÓN 06: TABLA COMPARATIVA -->
+      <section id="comparativa-negocio" class="band-slate band-divider w-full py-16 sm:py-24 px-4 sm:px-6">
         <div class="max-w-[1360px] mx-auto flex flex-col gap-8">
-          <div>
-            <span class="text-xs text-primary uppercase font-bold tracking-wider">Transformación del Modelo Operativo</span>
-            <h2 class="text-xl sm:text-3xl font-bold text-on-surface mt-1 tracking-tight">
+          <div class="flex flex-col gap-2">
+            <div class="section-chapter">
+              <span class="chapter-num">06</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Transformación del Modelo Operativo</span>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold font-display text-on-surface tracking-tight">
               Comparativa de Desempeño: Retail Tradicional vs. Arquitectura Adaptada
             </h2>
           </div>
 
-          <div class="w-full overflow-x-auto bg-surface-container rounded-2xl shadow-xl border border-surface-container-high/30">
+          <div class="w-full overflow-x-auto card-elevated rounded-2xl">
             <table class="w-full text-left min-w-[650px] text-xs sm:text-sm">
               <thead>
-                <tr class="bg-surface-container-high text-on-surface">
+                <tr class="bg-band-abyss/70 text-on-surface">
                   <th class="p-4 font-bold">Dimensión Estratégica</th>
                   <th class="p-4 text-outline font-medium">Retail Tradicional</th>
                   <th class="p-4 text-primary font-bold">Solución Adaptada (Paris Ramos)</th>
                 </tr>
               </thead>
-              <tbody class="divide-y divide-outline-variant/10">
+              <tbody class="divide-y divide-white/[0.06]">
                 <tr>
                   <td class="p-4 font-semibold text-on-surface">Aprovisionamiento</td>
                   <td class="p-4 text-on-surface-variant">Compras presenciales a ciegas y precios variables sujetos a intermediarios.</td>
@@ -838,18 +773,17 @@
         </div>
       </section>
 
-      <!-- LLAMADA A LA ACCIÓN FINAL -->
-      <section class="w-full py-12 sm:py-20 px-4 sm:px-6 bg-surface">
-        <div class="max-w-[1360px] mx-auto">
-          <div class="bg-surface-container-low rounded-3xl p-6 sm:p-12 shadow-2xl relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8 border border-surface-container-high/40">
-            <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
-            
+      <!-- SECCIÓN 07: LLAMADA A LA ACCIÓN FINAL -->
+      <section id="diagnostico-negocio" class="band-abyss band-divider w-full py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-[1360px] mx-auto flex flex-col gap-6">
+          <div class="section-chapter">
+            <span class="chapter-num">07</span>
+            <span class="chapter-rule"></span>
+            <span class="chapter-label">Diagnóstico Estratégico Directo</span>
+          </div>
+          <div class="card-elevated rounded-3xl p-6 sm:p-12 relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
             <div class="flex flex-col gap-3 max-w-2xl text-left relative z-10">
-              <span class="text-primary text-xs uppercase tracking-widest font-bold flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                DIAGNÓSTICO ESTRATÉGICO DIRECTO
-              </span>
-              <h2 class="text-xl sm:text-3xl font-bold text-on-surface tracking-tight">
+              <h2 class="text-xl sm:text-3xl font-bold font-display text-on-surface tracking-tight">
                 ¿Busca escalar un canal digital o blindar márgenes con datos y automatización?
               </h2>
               <p class="text-xs sm:text-base text-on-surface-variant leading-relaxed">
@@ -858,11 +792,11 @@
             </div>
 
             <div class="flex flex-col sm:flex-row lg:flex-col gap-3 w-full lg:w-auto relative z-10 flex-shrink-0">
-              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold px-6 py-3 rounded-lg hover:bg-primary-container shadow-md transition-all text-center" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer">
+              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl hover:bg-primary-container shadow-md transition-colors text-center" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer">
                 <span class="material-symbols-outlined text-[18px]">calendar_month</span>
                 Agendar Sesión de Diagnóstico (30 min)
               </a>
-              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-surface-container-high text-on-surface text-xs sm:text-sm font-medium px-6 py-3 rounded-lg hover:bg-surface-bright transition-all text-center" href="mailto:parisarc@gmail.com?subject=Solicitud%20de%20Resumen%20Ejecutivo%20(PDF)">
+              <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 card-subtle text-on-surface text-xs sm:text-sm font-medium px-6 py-3 rounded-xl hover:bg-white/[0.08] transition-colors text-center" href="mailto:parisarc@gmail.com?subject=Solicitud%20de%20Resumen%20Ejecutivo%20(PDF)">
                 <span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
                 Solicitar Resumen Ejecutivo (PDF)
               </a>
@@ -873,56 +807,28 @@
     </div>
   </main>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="w-full bg-surface-container-low border-t border-surface-container-high/40 py-8 px-4 sm:px-6">
-    <div class="w-full max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant text-center sm:text-left">
-      <p>© 2026 Paris Alejandro Ramos de Cervantes. Todos los derechos reservados.</p>
-      <div class="flex items-center gap-4">
-        <span>Seguridad Operativa</span>
-        <span>Cifrado de Datos</span>
-        <span>Protocolo Estratégico</span>
+  <!-- PIE DE PÁGINA UNIFICADO -->
+  <footer class="w-full bg-[#0a1222] border-t border-white/[0.08] py-10 px-4 sm:px-6">
+    <div class="w-full max-w-[1360px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant text-center md:text-left">
+      <div>
+        <p>© 2026 Paris Alejandro Ramos de Cervantes. Todos los derechos reservados.</p>
+        <p class="text-[11px] text-outline mt-0.5">Economista &amp; Mtro. en Administración · CDMX, México</p>
       </div>
+      <nav aria-label="Enlaces del pie de página" class="flex flex-wrap items-center justify-center md:justify-end gap-x-5 gap-y-2 text-xs">
+        <a class="hover:text-secondary transition-colors" href="https://parisramos.github.io/">Inicio</a>
+        <a class="hover:text-secondary transition-colors" href="https://parisramos.github.io/gobierno/">Soluciones Gobierno</a>
+        <a class="hover:text-secondary transition-colors" href="https://parisramos.github.io/negocio/">Soluciones Negocio</a>
+        <a class="hover:text-secondary transition-colors" href="https://parisramos.github.io/capacidades/">Stack de Capacidades</a>
+        <a class="hover:text-secondary transition-colors" href="https://parisramos.github.io/sitemap.xml">Mapa del Sitio</a>
+        <a class="hover:text-secondary transition-colors font-mono text-[11px] px-2 py-0.5 rounded bg-surface-container-high border border-surface-container-high/60 text-primary flex items-center gap-1" href="https://parisramos.github.io/llms.txt" title="Documentación estructurada para buscadores de IA y LLMs">
+          <span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span>
+          <span>llms.txt</span>
+        </a>
+      </nav>
     </div>
   </footer>
 
-  <!-- SCRIPT DE NAVEGACIÓN MÓVIL Y ACCESIBILIDAD -->
-  <script>
-    (function() {
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const closeBtn = document.getElementById('mobile-menu-close');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const links = document.querySelectorAll('.mobile-link');
-
-      function openMenu() {
-        if (!mobileMenu) return;
-        mobileMenu.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeMenu() {
-        if (!mobileMenu) return;
-        mobileMenu.classList.add('hidden');
-        document.body.style.overflow = '';
-      }
-
-      if (menuBtn) menuBtn.addEventListener('click', openMenu);
-      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
-
-      links.forEach(l => l.addEventListener('click', closeMenu));
-
-      if (mobileMenu) {
-        mobileMenu.addEventListener('click', function(e) {
-          if (e.target === mobileMenu) closeMenu();
-        });
-      }
-
-      window.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && mobileMenu && !mobileMenu.classList.contains('hidden')) {
-          closeMenu();
-        }
-      });
-    })();
-  </script>
+  <script src="../assets/site.js"></script>
 </body>
 
 </html>

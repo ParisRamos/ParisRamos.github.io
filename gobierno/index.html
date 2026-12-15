@@ -32,104 +32,11 @@
   <!-- ==================== FUENTES Y ESTILOS ==================== -->
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-
-  <style>
-    @layer base {
-      html, body { margin: 0; padding: 0; }
-      body { overscroll-behavior: none; }
-      main > :first-child { margin-top: 0 !important; }
-      main > :last-child { margin-bottom: 0 !important; }
-    }
-    ::-webkit-scrollbar { display: none; }
-    html { scroll-behavior: smooth; }
-  </style>
+  <link rel="stylesheet" href="../assets/theme.css">
 
   <!-- ==================== CONFIGURACIÓN DE TAILWIND ==================== -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      "darkMode": "class",
-      "theme": {
-        "extend": {
-          "colors": {
-            "primary-fixed": "#85f8c4",
-            "on-error": "#690005",
-            "on-primary": "#003825",
-            "on-secondary-fixed-variant": "#003ea8",
-            "surface": "#0b1326",
-            "surface-dim": "#0b1326",
-            "on-secondary": "#002a78",
-            "primary": "#68dba9",
-            "on-surface": "#dae2fd",
-            "on-primary-fixed-variant": "#005137",
-            "tertiary": "#89ceff",
-            "on-background": "#dae2fd",
-            "on-error-container": "#ffdad6",
-            "on-primary-container": "#00311f",
-            "error": "#ffb4ab",
-            "on-secondary-fixed": "#00174b",
-            "on-surface-variant": "#bccac0",
-            "inverse-surface": "#dae2fd",
-            "surface-container-lowest": "#060e20",
-            "outline": "#87948b",
-            "surface-bright": "#31394d",
-            "surface-tint": "#68dba9",
-            "outline-variant": "#3d4a42",
-            "inverse-on-surface": "#283044",
-            "on-tertiary": "#00344d",
-            "tertiary-container": "#009ada",
-            "secondary-fixed-dim": "#b4c5ff",
-            "primary-container": "#25a475",
-            "error-container": "#93000a",
-            "surface-variant": "#2d3449",
-            "secondary-container": "#0053db",
-            "on-tertiary-fixed-variant": "#004c6e",
-            "background": "#0b1326",
-            "on-secondary-container": "#cdd7ff",
-            "surface-container-low": "#131b2e",
-            "surface-container-highest": "#2d3449",
-            "on-primary-fixed": "#002114",
-            "secondary": "#b4c5ff",
-            "primary-fixed-dim": "#68dba9",
-            "secondary-fixed": "#dbe1ff",
-            "tertiary-fixed-dim": "#89ceff",
-            "inverse-primary": "#006c4a",
-            "surface-container": "#171f33",
-            "on-tertiary-container": "#002d43",
-            "tertiary-fixed": "#c9e6ff",
-            "on-tertiary-fixed": "#001e2f",
-            "surface-container-high": "#222a3d"
-          },
-          "borderRadius": {
-            "DEFAULT": "0.125rem",
-            "lg": "0.25rem",
-            "xl": "0.5rem",
-            "full": "0.75rem"
-          },
-          "spacing": {
-            "space-xs": "0.25rem",
-            "margin-md": "3rem",
-            "gutter-lg": "2rem",
-            "space-md": "1rem",
-            "space-xl": "2.5rem",
-            "gutter-sm": "1rem",
-            "gutter": "1.5rem",
-            "space-sm": "0.5rem",
-            "margin": "1.5rem",
-            "margin-lg": "5rem",
-            "space-lg": "1.5rem"
-          },
-          "fontFamily": {
-            "body-md": ["Geist", "sans-serif"],
-            "headline-md": ["Space Grotesk", "sans-serif"],
-            "display": ["Space Grotesk", "sans-serif"],
-            "headline-lg": ["Space Grotesk", "sans-serif"]
-          }
-        }
-      }
-    };
-  </script>
+  <script src="../assets/tailwind-config.js"></script>
 
   <!-- ==================== DATOS ESTRUCTURADOS (SCHEMA JSON-LD) ==================== -->
   <script type="application/ld+json">
@@ -148,19 +55,23 @@
   </script>
 </head>
 
-<body class="bg-surface font-body-md text-on-surface min-h-screen">
-  <!-- ENCABEZADO CON PROTECCIÓN MÓVIL -->
-  <header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high/50">
+<body data-accent="gobierno" class="bg-band-abyss font-body-md text-on-surface min-h-screen">
+  <!-- ENCABEZADO UNIFICADO CON PROTECCIÓN MÓVIL -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-band-abyss/90 backdrop-blur-xl border-b border-white/[0.08]">
     <div class="h-16 sm:h-20 w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex items-center justify-between gap-3">
       
       <!-- Nombre con espacio flexible -->
       <div class="flex-1 min-w-0 pr-2">
-        <a class="flex flex-col text-left group" href="/">
-          <span class="font-bold text-xs sm:text-base md:text-lg text-on-surface tracking-tight truncate group-hover:text-primary transition-colors">
-            Paris Alejandro Ramos de Cervantes
-          </span>
-          <span class="text-[9px] sm:text-xs text-outline uppercase tracking-wider truncate">
-            Líder de Soluciones Tecnológicas Adaptadas
+        <a class="flex flex-col text-left group" href="https://parisramos.github.io/">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span class="font-bold text-sm sm:text-base md:text-lg text-on-surface tracking-tight truncate group-hover:text-primary transition-colors">
+              <span class="sm:hidden tracking-wider font-extrabold">PARIS RAMOS</span>
+              <span class="hidden sm:inline">Paris Alejandro Ramos de Cervantes</span>
+            </span>
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse shrink-0"></span>
+          </div>
+          <span class="text-[11px] sm:text-xs text-primary sm:text-outline uppercase tracking-wider truncate">
+            Forward Deployed &amp; Estratega de Datos
           </span>
         </a>
       </div>
@@ -168,7 +79,7 @@
       <!-- Navegación de escritorio -->
       <nav class="hidden xl:flex items-center gap-4 flex-shrink-0">
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/">Inicio</a>
-        <a aria-current="page" class="text-primary font-medium text-sm bg-surface-container-high px-3 py-1.5 rounded-lg" href="https://parisramos.github.io/gobierno/">Soluciones Gobierno</a>
+        <a aria-current="page" class="text-primary font-medium text-sm bg-white/[0.06] px-3 py-1.5 rounded-lg border border-primary/20" href="https://parisramos.github.io/gobierno/">Soluciones Gobierno</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/negocio/">Soluciones Negocio</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/capacidades/">Stack de Capacidades</a>
         <a class="text-sm text-on-surface-variant hover:text-on-surface transition-colors" href="https://parisramos.github.io/#contacto">Trayectoria &amp; Contacto</a>
@@ -176,15 +87,16 @@
 
       <!-- Botón de acción y menú móvil -->
       <div class="flex items-center gap-2 flex-shrink-0">
-        <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold p-2 sm:px-4 sm:py-2 rounded-lg hover:bg-primary-container transition-all shadow-[0_0_12px_rgba(104,219,169,0.25)]" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer" title="Agendar Diagnóstico (30 min)">
+        <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold p-2 sm:px-4 sm:py-2 rounded-lg hover:bg-primary-container transition-colors shadow-[0_0_12px_rgba(104,219,169,0.25)]" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer" title="Agendar Diagnóstico (30 min)">
           <span class="material-symbols-outlined text-[20px] sm:text-[18px] sm:mr-1.5">calendar_month</span>
           <span class="hidden sm:inline">Agendar Diagnóstico</span>
         </a>
-        <button id="mobile-menu-btn" aria-label="Abrir menú de navegación" class="xl:hidden flex items-center justify-center p-2 rounded-lg bg-surface-container-high text-on-surface hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" class="xl:hidden flex items-center justify-center p-2 rounded-lg bg-surface-container-high text-on-surface hover:text-primary transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
           <span class="material-symbols-outlined text-[22px]">menu</span>
         </button>
       </div>
     </div>
+    <div id="reading-progress" aria-hidden="true"></div>
   </header>
 
   <!-- MENÚ MÓVIL DESPLEGABLE -->
@@ -193,7 +105,7 @@
       <div class="flex flex-col gap-6">
         <div class="flex items-center justify-between pb-4 border-b border-surface-variant/40">
           <span class="font-bold text-sm text-on-surface tracking-tight">Navegación</span>
-          <button id="mobile-menu-close" aria-label="Cerrar menú" class="p-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <button id="mobile-menu-close" type="button" aria-label="Cerrar menú" class="p-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
             <span class="material-symbols-outlined">close</span>
           </button>
         </div>
@@ -224,28 +136,25 @@
     </div>
   </div>
 
-  <main class="w-full pt-16 sm:pt-20 bg-surface min-h-[calc(100vh-20rem)]">
+  <main class="w-full pt-16 sm:pt-20">
     <div class="flex flex-col w-full">
-      <!-- Glow superior -->
-      <div class="relative w-full max-w-[1360px] mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-12 overflow-hidden">
-        <div class="absolute -top-32 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
-        <div class="absolute top-1/3 -right-24 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
-
-        <!-- Breadcrumbs y Encabezado de la página -->
-        <section class="flex flex-col gap-4 mb-8 sm:mb-12">
+      <!-- SECCIÓN 01: HERO SECTOR PÚBLICO & MÉTRICAS -->
+      <section id="resumen-gobierno" class="band-abyss band-hero-atmosphere w-full py-12 sm:py-16 lg:py-20">
+        <div class="w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-col gap-6">
           <nav class="flex items-center gap-2 text-xs text-outline uppercase tracking-wider">
-            <a class="text-on-surface-variant hover:text-primary transition-colors" href="/">Inicio</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://parisramos.github.io/">Inicio</a>
             <span class="text-outline-variant">/</span>
             <span class="text-primary font-semibold truncate">Soluciones Gobierno &amp; Sector Público</span>
           </nav>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
             <div class="lg:col-span-8 flex flex-col gap-3">
-              <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full w-fit">
-                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                <span class="text-[10px] sm:text-xs text-primary font-bold uppercase tracking-widest">Sector Público Federal • Auditoría &amp; Misión Crítica</span>
+              <div class="section-chapter">
+                <span class="chapter-num">01</span>
+                <span class="chapter-rule"></span>
+                <span class="chapter-label">Sector Público Federal · Auditoría &amp; Misión Crítica</span>
               </div>
-              <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-on-surface tracking-tight leading-tight">
+              <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-on-surface tracking-tight leading-tight">
                 Ingeniería de Sistemas, Auditoría Forense y Escala Institucional
               </h1>
               <p class="text-sm sm:text-base text-on-surface-variant max-w-3xl leading-relaxed">
@@ -253,7 +162,7 @@
               </p>
             </div>
             <div class="lg:col-span-4 flex flex-col justify-end">
-              <div class="p-4 bg-surface-container-low rounded-xl flex items-center justify-between shadow-sm border border-surface-container-high/40">
+              <div class="p-4 card-elevated rounded-xl flex items-center justify-between">
                 <div class="flex items-center gap-3">
                   <span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
                   <div class="flex flex-col">
@@ -261,140 +170,153 @@
                     <span class="text-xs text-on-surface-variant">Diversas Instituciones Públicas</span>
                   </div>
                 </div>
-                <span class="text-[10px] font-semibold bg-primary/10 text-primary px-2 py-0.5 rounded">En Producción</span>
+                <span class="text-[10px] font-semibold bg-primary/10 text-primary px-2 py-0.5 rounded border border-primary/20">En Producción</span>
               </div>
             </div>
           </div>
 
           <!-- Franja de Métricas / KPIs -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
-            <div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between shadow-sm border border-surface-container-high/30">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-2">
+            <div class="card-elevated p-4 rounded-xl flex flex-col justify-between">
               <div class="flex items-center justify-between text-outline mb-1">
                 <span class="text-[11px] uppercase tracking-wider">Administración de asistencia</span>
                 <span class="material-symbols-outlined text-[18px] text-primary">groups</span>
               </div>
               <div class="flex items-baseline gap-2">
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface">2,800+</span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface kpi-value">2,800+</span>
                 <span class="text-xs text-primary font-semibold">Gobierno Federal</span>
               </div>
               <p class="text-xs text-on-surface-variant mt-1">Gestión en tiempo real en 32 representaciones territoriales.</p>
             </div>
 
-            <div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between shadow-sm border border-surface-container-high/30">
+            <div class="card-elevated p-4 rounded-xl flex flex-col justify-between">
               <div class="flex items-center justify-between text-outline mb-1">
                 <span class="text-[11px] uppercase tracking-wider">Comprobantes Fiscales</span>
                 <span class="material-symbols-outlined text-[18px] text-tertiary">receipt_long</span>
               </div>
               <div class="flex items-baseline gap-2">
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface">469,000+</span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface kpi-value">469,000+</span>
                 <span class="text-xs text-tertiary font-semibold">CFDI 3.3/4.0</span>
               </div>
               <p class="text-xs text-on-surface-variant mt-1">Conciliación tributaria vs cifras del SAT (2019-2026).</p>
             </div>
 
-            <div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between shadow-sm border border-surface-container-high/30">
+            <div class="card-elevated p-4 rounded-xl flex flex-col justify-between">
               <div class="flex items-center justify-between text-outline mb-1">
                 <span class="text-[11px] uppercase tracking-wider">Cumplimiento Legal</span>
                 <span class="material-symbols-outlined text-[18px] text-primary">gavel</span>
               </div>
               <div class="flex items-baseline gap-2">
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface">100%</span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface kpi-value">100%</span>
                 <span class="text-xs text-primary font-semibold">de cumplimiento</span>
               </div>
               <p class="text-xs text-on-surface-variant mt-1">Atención de observaciones de auditorías internas y externas.</p>
             </div>
 
-            <div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between shadow-sm border border-surface-container-high/30">
+            <div class="card-elevated p-4 rounded-xl flex flex-col justify-between">
               <div class="flex items-center justify-between text-outline mb-1">
                 <span class="text-[11px] uppercase tracking-wider">Latencia Analítica</span>
                 <span class="material-symbols-outlined text-[18px] text-secondary">speed</span>
               </div>
               <div class="flex items-baseline gap-2">
-                <span class="text-2xl sm:text-3xl font-bold text-on-surface">19.88 ms</span>
+                <span class="text-2xl sm:text-3xl font-bold text-on-surface kpi-value">19.88 ms</span>
                 <span class="text-xs text-secondary font-semibold">500× Aceleración</span>
               </div>
               <p class="text-xs text-on-surface-variant mt-1">Búsqueda Two-Stage sobre 195k+ recibos con B-Tree relacional.</p>
             </div>
           </div>
-        </section>
-
-        <!-- Filtros interactivos accesibles -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-8" role="tablist" aria-label="Filtro de proyectos por categoría">
-          <button type="button" role="tab" aria-selected="true" class="filter-tab px-4 py-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold rounded-lg shadow-sm whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-all" onclick="filterDossier('all')">
-            Todos los Proyectos Insignia (2)
-          </button>
-          <button type="button" role="tab" aria-selected="false" class="filter-tab px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-xs sm:text-sm rounded-lg transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-sica" onclick="filterDossier('sica')">
-            Gobernanza &amp; Nómina Masiva (SICA V3.0)
-          </button>
-          <button type="button" role="tab" aria-selected="false" class="filter-tab px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-xs sm:text-sm rounded-lg transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-cfdi" onclick="filterDossier('cfdi')">
-            Auditoría Fiscal Forense (CFDI SAT)
-          </button>
         </div>
+      </section>
 
-        <!-- DOSSIER DE PROYECTOS -->
-        <div class="flex flex-col gap-8 sm:gap-12">
-          
-          <!-- PROYECTO 1: SICA -->
-          <article class="project-card bg-surface-container-low rounded-xl p-5 sm:p-8 shadow-md border border-surface-container-high/30 transition-all" id="project-sica">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-4">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-1 bg-primary/10 text-primary text-[10px] sm:text-xs uppercase rounded font-bold tracking-wider">
-                  GOBERNANZA LABORAL &amp; NÓMINA | SICA V3.0
-                </span>
-                <span class="text-outline text-xs">•</span>
-                <span class="text-on-surface-variant text-xs font-medium">Gobierno Federal</span>
-              </div>
-              <div class="flex items-center gap-1.5 text-outline text-xs">
-                <span class="material-symbols-outlined text-[16px] text-primary">security</span>
-                <span>Cifrado AES-256 • RBAC / RLS</span>
-              </div>
+      <!-- SECCIÓN 02: DOSSIER DE PROYECTOS INSIGNIA -->
+      <section id="dossier-gobierno" class="band-slate band-divider w-full py-16 sm:py-24">
+        <div class="w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-col gap-8">
+          <div class="flex flex-col gap-2">
+            <div class="section-chapter">
+              <span class="chapter-num">02</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Dossier de Proyectos Insignia</span>
             </div>
+            <h2 class="text-2xl sm:text-3xl font-bold font-display text-on-surface">Sistemas de Misión Crítica y Auditoría Fiscal</h2>
+          </div>
 
-            <h2 class="text-lg sm:text-2xl font-bold text-on-surface tracking-tight mt-1">
-              SICA — Sistema Integral de Control de Asistencia, Incidencias y Descuentos de Nómina
-            </h2>
-            <p class="text-xs sm:text-sm text-on-surface-variant mt-2 max-w-4xl leading-relaxed">
-              Ecosistema institucional descentralizado para la administración de personal, validación de tolerancias, dictamen automatizado de incidencias y analisis de descuentos quincenales bajo las Condiciones Generales de Trabajo vigentes.
-            </p>
+          <!-- Filtros interactivos accesibles -->
+          <div class="flex items-center gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Filtro de proyectos por categoría">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab px-4 py-2 bg-primary text-on-primary text-xs sm:text-sm font-semibold rounded-lg shadow-sm whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-all" onclick="filterDossier('all')">
+              Todos los Proyectos Insignia (2)
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-xs sm:text-sm rounded-lg transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-sica" onclick="filterDossier('sica')">
+              Gobernanza &amp; Nómina Masiva (SICA V3.0)
+            </button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab px-4 py-2 bg-surface-container text-on-surface-variant hover:text-on-surface text-xs sm:text-sm rounded-lg transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" id="btn-cfdi" onclick="filterDossier('cfdi')">
+              Auditoría Fiscal Forense (CFDI SAT)
+            </button>
+          </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6 items-start">
-              <div class="lg:col-span-7 flex flex-col gap-4">
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
-                  <div class="flex items-center gap-1.5 text-error mb-2">
-                    <span class="material-symbols-outlined text-[18px]">warning</span>
-                    <span class="text-xs font-bold uppercase tracking-wider">Desafío Institucional</span>
-                  </div>
-                  <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                    Más de 2,800 trabajadores distribuidos en 32 representaciones y residencias a nivel nacional operando con dispersión documental en papel, falta de trazabilidad forense, discrecionalidad en justificantes y demoras de hasta 3 semanas para computar penalizaciones y descuentos quincenales, provocando inconsistencias ante el Órgano Interno de Control (OIC).
-                  </p>
+          <!-- DOSSIER DE PROYECTOS -->
+          <div class="flex flex-col gap-8 sm:gap-12">
+            
+            <!-- PROYECTO 1: SICA -->
+            <article class="project-card card-elevated rounded-2xl p-5 sm:p-8" id="project-sica">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-1 bg-primary/10 text-primary text-[10px] sm:text-xs uppercase rounded font-bold tracking-wider">
+                    GOBERNANZA LABORAL &amp; NÓMINA | SICA V3.0
+                  </span>
+                  <span class="text-outline text-xs">•</span>
+                  <span class="text-on-surface-variant text-xs font-medium">Gobierno Federal</span>
                 </div>
-
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
-                  <div class="flex items-center gap-1.5 text-primary mb-2">
-                    <span class="material-symbols-outlined text-[18px]">terminal</span>
-                    <span class="text-xs font-bold uppercase tracking-wider">Solución Arquitectónica Adaptada</span>
-                  </div>
-                  <div class="flex flex-col gap-2 text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                    <p><strong class="text-on-surface">MotorReglas con Caché O(1):</strong> Pipeline optimizado que computa retardos mayores, menores y faltas injustificadas en memoria sin consultas N+1 sobre bases distribuidas.</p>
-                    <p><strong class="text-on-surface">Garantía Normativa de 48 Horas:</strong> Subsistema <code class="text-tertiary font-mono text-xs">BusinessCalendar</code> que calcula dinámicamente ventanas de aclaración de 48 horas hábiles exactas excluyendo fines de semana y festivos oficiales del DOF.</p>
-                    <p><strong class="text-on-surface">Dictamen Automatizado &amp; Firma Re-Auth:</strong> Modos AUTO, N y J con firma administrativa protegida por re-autenticación y emisión de constancias PDF landscape oficiales.</p>
-                    <p><strong class="text-on-surface">Trazabilidad Inmutable:</strong> Tablas <code class="text-tertiary font-mono text-xs">BitacoraCambioAsistencia</code> y <code class="text-tertiary font-mono text-xs">HistoricoEstatusEmpleado</code> con registro de IP, User-Agent, delta de valores y sellos inalterables.</p>
-                  </div>
-                </div>
-
-                <div class="flex flex-wrap gap-1.5">
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">Django Enterprise</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">PostgreSQL / MariaDB</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">BusinessCalendar Engine</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">WeasyPrint PDF Core</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">Redis Cache O(1)</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">RBAC / RLS</span>
+                <div class="flex items-center gap-1.5 text-outline text-xs">
+                  <span class="material-symbols-outlined text-[16px] text-primary">security</span>
+                  <span>Cifrado AES-256 • RBAC / RLS</span>
                 </div>
               </div>
 
-              <div class="lg:col-span-5 flex flex-col gap-4">
-                <!-- Showcase Visual Interfaz Real SICA -->
-                <div class="bg-surface-container p-3 sm:p-3.5 rounded-lg shadow-sm border border-surface-container-high/40 group/card transition-all hover:border-primary/40">
+              <h3 class="text-lg sm:text-2xl font-bold font-display text-on-surface tracking-tight mt-1">
+                SICA — Sistema Integral de Control de Asistencia, Incidencias y Descuentos de Nómina
+              </h3>
+              <p class="text-xs sm:text-sm text-on-surface-variant mt-2 max-w-4xl leading-relaxed">
+                Ecosistema institucional descentralizado para la administración de personal, validación de tolerancias, dictamen automatizado de incidencias y analisis de descuentos quincenales bajo las Condiciones Generales de Trabajo vigentes.
+              </p>
+
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6 items-start">
+                <div class="lg:col-span-7 flex flex-col gap-4">
+                  <div class="card-subtle p-4 rounded-xl border-l-2 border-l-error/70">
+                    <div class="flex items-center gap-1.5 text-error mb-2">
+                      <span class="material-symbols-outlined text-[18px]">warning</span>
+                      <span class="text-xs font-bold uppercase tracking-wider">Desafío Institucional</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Más de 2,800 trabajadores distribuidos en 32 representaciones y residencias a nivel nacional operando con dispersión documental en papel, falta de trazabilidad forense, discrecionalidad en justificantes y demoras de hasta 3 semanas para computar penalizaciones y descuentos quincenales, provocando inconsistencias ante el Órgano Interno de Control (OIC).
+                    </p>
+                  </div>
+
+                  <div class="card-subtle p-4 rounded-xl border-l-2 border-l-primary/70">
+                    <div class="flex items-center gap-1.5 text-primary mb-2">
+                      <span class="material-symbols-outlined text-[18px]">terminal</span>
+                      <span class="text-xs font-bold uppercase tracking-wider">Solución Arquitectónica Adaptada</span>
+                    </div>
+                    <div class="flex flex-col gap-2 text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      <p><strong class="text-on-surface">MotorReglas con Caché O(1):</strong> Pipeline optimizado que computa retardos mayores, menores y faltas injustificadas en memoria sin consultas N+1 sobre bases distribuidas.</p>
+                      <p><strong class="text-on-surface">Garantía Normativa de 48 Horas:</strong> Subsistema <code class="text-tertiary font-mono text-xs">BusinessCalendar</code> que calcula dinámicamente ventanas de aclaración de 48 horas hábiles exactas excluyendo fines de semana y festivos oficiales del DOF.</p>
+                      <p><strong class="text-on-surface">Dictamen Automatizado &amp; Firma Re-Auth:</strong> Modos AUTO, N y J con firma administrativa protegida por re-autenticación y emisión de constancias PDF landscape oficiales.</p>
+                      <p><strong class="text-on-surface">Trazabilidad Inmutable:</strong> Tablas <code class="text-tertiary font-mono text-xs">BitacoraCambioAsistencia</code> y <code class="text-tertiary font-mono text-xs">HistoricoEstatusEmpleado</code> con registro de IP, User-Agent, delta de valores y sellos inalterables.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">Django Enterprise</span>
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">PostgreSQL / MariaDB</span>
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">BusinessCalendar Engine</span>
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">WeasyPrint PDF Core</span>
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">Redis Cache O(1)</span>
+                    <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">RBAC / RLS</span>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 flex flex-col gap-4">
+                  <!-- Showcase Visual Interfaz Real SICA -->
+                  <div class="card-subtle p-3 sm:p-3.5 rounded-xl group/card transition-colors hover:border-primary/40">
                   <div class="flex items-center justify-between pb-2 px-1 text-xs">
                     <div class="flex items-center gap-1.5">
                       <span class="w-2.5 h-2.5 rounded-full bg-error/70"></span>
@@ -451,23 +373,23 @@
                   </div>
                 </div>
 
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
+                <div class="card-subtle p-4 rounded-xl">
                   <span class="text-xs text-outline uppercase tracking-wider block mb-3 font-semibold">Impacto Cuantificable</span>
                   <div class="grid grid-cols-2 gap-3">
-                    <div class="p-3 bg-surface-container-low rounded">
-                      <span class="text-xl sm:text-2xl font-bold text-primary">85%</span>
+                    <div class="p-3 bg-band-abyss/60 rounded-lg">
+                      <span class="text-xl sm:text-2xl font-bold text-primary kpi-value">85%</span>
                       <span class="text-xs text-on-surface-variant block mt-1">Reducción en tiempo de captura quincenal</span>
                     </div>
-                    <div class="p-3 bg-surface-container-low rounded">
-                      <span class="text-xl sm:text-2xl font-bold text-secondary">48h</span>
+                    <div class="p-3 bg-band-abyss/60 rounded-lg">
+                      <span class="text-xl sm:text-2xl font-bold text-secondary kpi-value">48h</span>
                       <span class="text-xs text-on-surface-variant block mt-1">Procedimiento verificado en ventana de tiempo establecido</span>
                     </div>
-                    <div class="p-3 bg-surface-container-low rounded">
-                      <span class="text-xl sm:text-2xl font-bold text-tertiary">292</span>
+                    <div class="p-3 bg-band-abyss/60 rounded-lg">
+                      <span class="text-xl sm:text-2xl font-bold text-tertiary kpi-value">292</span>
                       <span class="text-xs text-on-surface-variant block mt-1">Pruebas unitarias/regresión (100%)</span>
                     </div>
-                    <div class="p-3 bg-surface-container-low rounded">
-                      <span class="text-xl sm:text-2xl font-bold text-primary">0</span>
+                    <div class="p-3 bg-band-abyss/60 rounded-lg">
+                      <span class="text-xl sm:text-2xl font-bold text-primary kpi-value">0</span>
                       <span class="text-xs text-on-surface-variant block mt-1">Vulnerabilidades IDOR registradas</span>
                     </div>
                   </div>
@@ -485,7 +407,7 @@
           </article>
 
           <!-- PROYECTO 2: CFDI SAT -->
-          <article class="project-card bg-surface-container-low rounded-xl p-5 sm:p-8 shadow-md border border-surface-container-high/30 transition-all" id="project-cfdi">
+          <article class="project-card card-elevated rounded-2xl p-5 sm:p-8" id="project-cfdi">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-4">
               <div class="flex items-center gap-2">
                 <span class="px-2.5 py-1 bg-tertiary/10 text-tertiary text-[10px] sm:text-xs uppercase rounded font-bold tracking-wider">
@@ -500,16 +422,16 @@
               </div>
             </div>
 
-            <h2 class="text-lg sm:text-2xl font-bold text-on-surface tracking-tight mt-1">
+            <h3 class="text-lg sm:text-2xl font-bold font-display text-on-surface tracking-tight mt-1">
               Plataforma de Auditoría Forense Fiscal, Ingesta Masiva y Conciliación CFDI / SAT
-            </h2>
+            </h3>
             <p class="text-xs sm:text-sm text-on-surface-variant mt-2 max-w-4xl leading-relaxed">
               Arquitectura Data Warehousing relacional de alta velocidad con motor de análisis de sintaxis abstracta (AST) para verificación de retenciones del Art. 96 LISR y conciliación contra Visor Patronal del SAT.
             </p>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6 items-start">
               <div class="lg:col-span-7 flex flex-col gap-4">
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
+                <div class="card-subtle p-4 rounded-xl border-l-2 border-l-error/70">
                   <div class="flex items-center gap-1.5 text-error mb-2">
                     <span class="material-symbols-outlined text-[18px]">crisis_alert</span>
                     <span class="text-xs font-bold uppercase tracking-wider">Desafío Institucional</span>
@@ -519,7 +441,7 @@
                   </p>
                 </div>
 
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
+                <div class="card-subtle p-4 rounded-xl border-l-2 border-l-tertiary/70">
                   <div class="flex items-center gap-1.5 text-tertiary mb-2">
                     <span class="material-symbols-outlined text-[18px]">memory</span>
                     <span class="text-xs font-bold uppercase tracking-wider">Solución Arquitectónica Adaptada</span>
@@ -533,18 +455,18 @@
                 </div>
 
                 <div class="flex flex-wrap gap-1.5">
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">CFDI Nómina 1.2</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">Anexo 20 SAT</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">AST Rule Engine</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">Covering B-Tree Indices</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">Strategy Pattern</span>
-                  <span class="px-2 py-0.5 bg-surface-container-high text-on-surface text-[11px] rounded">SHA-256 Deduplication</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">CFDI Nómina 1.2</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">Anexo 20 SAT</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">AST Rule Engine</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">Covering B-Tree Indices</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">Strategy Pattern</span>
+                  <span class="px-2 py-0.5 bg-white/[0.06] text-on-surface text-[11px] rounded">SHA-256 Deduplication</span>
                 </div>
               </div>
 
               <div class="lg:col-span-5 flex flex-col gap-4">
                 <!-- Showcase Visual Interfaz Real CFDI SAT -->
-                <div class="bg-surface-container p-3 sm:p-3.5 rounded-lg shadow-sm border border-surface-container-high/40 group/card transition-all hover:border-tertiary/40">
+                <div class="card-subtle p-3 sm:p-3.5 rounded-xl group/card transition-colors hover:border-tertiary/40">
                   <div class="flex items-center justify-between pb-2 px-1 text-xs">
                     <div class="flex items-center gap-1.5">
                       <span class="w-2.5 h-2.5 rounded-full bg-error/70"></span>
@@ -601,26 +523,26 @@
                   </div>
                 </div>
 
-                <div class="bg-surface-container p-4 rounded-lg shadow-sm">
+                <div class="card-subtle p-4 rounded-xl">
                   <div class="flex items-center justify-between mb-2">
                     <span class="text-xs text-outline uppercase tracking-wider font-semibold">Benchmark Analítico</span>
-                    <span class="text-tertiary text-xs font-bold">7,569× más veloz</span>
+                    <span class="text-tertiary text-xs font-bold kpi-value">7,569× más veloz</span>
                   </div>
                   <div class="flex flex-col gap-1 mb-3">
                     <div class="flex justify-between text-xs text-on-surface-variant">
                       <span>Consulta Legacy OLTP</span>
-                      <span class="text-error font-mono">150.48 s</span>
+                      <span class="text-error font-mono kpi-value">150.48 s</span>
                     </div>
-                    <div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+                    <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden">
                       <div class="bg-error h-full rounded-full" style="width: 100%"></div>
                     </div>
                   </div>
                   <div class="flex flex-col gap-1">
                     <div class="flex justify-between text-xs text-on-surface-variant">
                       <span>Data Warehouse + AST</span>
-                      <span class="text-primary font-mono font-bold">19.88 ms</span>
+                      <span class="text-primary font-mono font-bold kpi-value">19.88 ms</span>
                     </div>
-                    <div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+                    <div class="w-full bg-band-abyss/80 h-2 rounded-full overflow-hidden">
                       <div class="bg-primary h-full rounded-full" style="width: 2%"></div>
                     </div>
                   </div>
@@ -637,68 +559,85 @@
             </div>
           </article>
         </div>
+        </div>
+      </section>
 
-        <!-- TABLA COMPARATIVA -->
-        <section class="mt-12 sm:mt-16 bg-surface-container-low rounded-xl p-5 sm:p-8 shadow-md border border-surface-container-high/30">
-          <div class="flex flex-col gap-1 mb-6">
-            <span class="text-xs text-primary uppercase font-bold tracking-wider">Transformación del Modelo Operativo</span>
-            <h3 class="text-lg sm:text-2xl font-bold text-on-surface">De la Discrecionalidad a la Certeza Técnica y Forense</h3>
-          </div>
-          <div class="overflow-x-auto">
-            <table class="w-full text-left text-xs sm:text-sm">
-              <thead>
-                <tr class="bg-surface-container text-outline uppercase text-[11px]">
-                  <th class="p-3 sm:p-4 rounded-l">Dimensión de Gobierno</th>
-                  <th class="p-3 sm:p-4">Operación Previa (Tradicional)</th>
-                  <th class="p-3 sm:p-4 rounded-r text-primary">Solución Adaptada (Paris Ramos)</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-outline-variant/10">
-                <tr>
-                  <td class="p-3 sm:p-4 font-semibold text-on-surface">Cálculo de Nómina &amp; Sábana</td>
-                  <td class="p-3 sm:p-4 text-on-surface-variant">7 a 15 días de procesamiento manual, demoras e incertidumbre en registros.</td>
-                  <td class="p-3 sm:p-4 text-on-surface"><span class="text-primary font-bold">Menos de 48h.</span> Motor O(1) en memoria con trazabilidad inmutable.</td>
-                </tr>
-                <tr>
-                  <td class="p-3 sm:p-4 font-semibold text-on-surface">Garantía de Debido Proceso</td>
-                  <td class="p-3 sm:p-4 text-on-surface-variant">Justificantes en papel y discrecionalidad de enlaces administrativos.</td>
-                  <td class="p-3 sm:p-4 text-on-surface"><span class="text-primary font-bold">Ventana exacta de 48h</span> que establecen un nuevo estándar de transparencia y certeza.</td>
-                </tr>
-                <tr>
-                  <td class="p-3 sm:p-4 font-semibold text-on-surface">Auditoría Fiscal Nómina CFDI</td>
-                  <td class="p-3 sm:p-4 text-on-surface-variant">Consultas lentas (+150s) y asimetrías ante Visor del SAT sin explicación o descargos.</td>
-                  <td class="p-3 sm:p-4 text-on-surface"><span class="text-tertiary font-bold">Respuestas optimizadas</span> AST y Rollup tables sobre 469k+ CFDIs.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- BANNER DE CONSULTORÍA -->
-        <section class="mt-12 sm:mt-16 bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high rounded-xl p-6 sm:p-10 shadow-xl border border-surface-container-high/40">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-            <div class="lg:col-span-8 flex flex-col gap-2">
-              <span class="text-xs text-primary uppercase font-bold tracking-wider">Gobernanza Institucional</span>
-              <h3 class="text-xl sm:text-2xl font-bold text-on-surface">
-                ¿Su dependencia requiere regularizar sistemas críticos o mitigar riesgos de auditoría?
-              </h3>
-              <p class="text-xs sm:text-sm text-on-surface-variant">
-                Disponible para diagnósticos de misión crítica, regularización de nómina masiva, auditoría fiscal SAT y despliegue de plataformas de alta disponibilidad.
-              </p>
+      <!-- SECCIÓN 03: TABLA COMPARATIVA -->
+      <section id="transformacion-operativa" class="band-elevated band-divider w-full py-16 sm:py-24">
+        <div class="w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <div class="section-chapter">
+              <span class="chapter-num">03</span>
+              <span class="chapter-rule"></span>
+              <span class="chapter-label">Transformación del Modelo Operativo</span>
             </div>
-            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
-              <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold px-5 py-3 rounded-lg hover:bg-primary-container transition-all shadow-[0_0_16px_rgba(104,219,169,0.3)] text-center" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer">
-                <span class="material-symbols-outlined text-[18px] mr-1.5">calendar_month</span>
-                Agendar Diagnóstico (30 min)
-              </a>
-              <a class="inline-flex items-center justify-center bg-surface-container-highest text-on-surface text-xs sm:text-sm font-medium px-4 py-3 rounded-lg hover:bg-surface-bright transition-all text-center" href="mailto:parisarc@gmail.com?subject=Solicitud%20de%20Dossier%20de%20Proyectos%20(PDF)">
-                <span class="material-symbols-outlined text-[18px] mr-1.5">description</span>
-                Solicitar Dossier (PDF)
-              </a>
+            <h2 class="text-2xl sm:text-3xl font-bold font-display text-on-surface">De la Discrecionalidad a la Certeza Técnica y Forense</h2>
+          </div>
+          <div class="card-elevated rounded-2xl p-5 sm:p-8">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs sm:text-sm min-w-[540px]">
+                <thead>
+                  <tr class="bg-band-abyss/70 text-outline uppercase text-[11px]">
+                    <th class="p-3 sm:p-4 rounded-l">Dimensión de Gobierno</th>
+                    <th class="p-3 sm:p-4">Operación Previa (Tradicional)</th>
+                    <th class="p-3 sm:p-4 rounded-r text-primary">Solución Adaptada (Paris Ramos)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-white/[0.06]">
+                  <tr>
+                    <td class="p-3 sm:p-4 font-semibold text-on-surface">Cálculo de Nómina &amp; Sábana</td>
+                    <td class="p-3 sm:p-4 text-on-surface-variant">7 a 15 días de procesamiento manual, demoras e incertidumbre en registros.</td>
+                    <td class="p-3 sm:p-4 text-on-surface"><span class="text-primary font-bold">Menos de 48h.</span> Motor O(1) en memoria con trazabilidad inmutable.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 sm:p-4 font-semibold text-on-surface">Garantía de Debido Proceso</td>
+                    <td class="p-3 sm:p-4 text-on-surface-variant">Justificantes en papel y discrecionalidad de enlaces administrativos.</td>
+                    <td class="p-3 sm:p-4 text-on-surface"><span class="text-primary font-bold">Ventana exacta de 48h</span> que establecen un nuevo estándar de transparencia y certeza.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 sm:p-4 font-semibold text-on-surface">Auditoría Fiscal Nómina CFDI</td>
+                    <td class="p-3 sm:p-4 text-on-surface-variant">Consultas lentas (+150s) y asimetrías ante Visor del SAT sin explicación o descargos.</td>
+                    <td class="p-3 sm:p-4 text-on-surface"><span class="text-tertiary font-bold">Respuestas optimizadas</span> AST y Rollup tables sobre 469k+ CFDIs.</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 04: BANNER DE CONSULTORÍA -->
+      <section id="diagnostico-gobierno" class="band-abyss band-divider w-full py-16 sm:py-24">
+        <div class="w-full max-w-[1360px] mx-auto px-4 sm:px-6 flex flex-col gap-6">
+          <div class="section-chapter">
+            <span class="chapter-num">04</span>
+            <span class="chapter-rule"></span>
+            <span class="chapter-label">Gobernanza Institucional</span>
+          </div>
+          <div class="card-elevated rounded-2xl p-6 sm:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-8 flex flex-col gap-2">
+                <h2 class="text-xl sm:text-2xl font-bold font-display text-on-surface">
+                  ¿Su dependencia requiere regularizar sistemas críticos o mitigar riesgos de auditoría?
+                </h2>
+                <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                  Disponible para diagnósticos de misión crítica, regularización de nómina masiva, auditoría fiscal SAT y despliegue de plataformas de alta disponibilidad.
+                </p>
+              </div>
+              <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
+                <a class="inline-flex items-center justify-center bg-primary text-on-primary text-xs sm:text-sm font-semibold px-5 py-3 rounded-xl hover:bg-primary-container transition-colors shadow-[0_0_16px_rgba(104,219,169,0.3)] text-center" href="https://calendar.app.google/v783oTm6qiuVw1sg7" target="_blank" rel="noreferrer">
+                  <span class="material-symbols-outlined text-[18px] mr-1.5">calendar_month</span>
+                  Agendar Diagnóstico (30 min)
+                </a>
+                <a class="inline-flex items-center justify-center card-subtle text-on-surface text-xs sm:text-sm font-medium px-4 py-3 rounded-xl hover:bg-white/[0.08] transition-colors text-center" href="mailto:parisarc@gmail.com?subject=Solicitud%20de%20Dossier%20de%20Proyectos%20(PDF)">
+                  <span class="material-symbols-outlined text-[18px] mr-1.5">description</span>
+                  Solicitar Dossier (PDF)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -927,64 +866,28 @@
     });
   </script>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="w-full bg-surface-container-low border-t border-surface-container-high/40 py-8 px-4 sm:px-6">
-    <div class="w-full max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant text-center sm:text-left">
-      <p>© 2026 Paris Alejandro Ramos de Cervantes. Todos los derechos reservados.</p>
-      <div class="flex items-center gap-4">
-        <span>Seguridad Operativa</span>
-        <span>Cifrado de Datos</span>
-        <span>Protocolo Estratégico</span>
+  <!-- PIE DE PÁGINA UNIFICADO -->
+  <footer class="w-full bg-[#0a1222] border-t border-white/[0.08] py-10 px-4 sm:px-6">
+    <div class="w-full max-w-[1360px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant text-center md:text-left">
+      <div>
+        <p>© 2026 Paris Alejandro Ramos de Cervantes. Todos los derechos reservados.</p>
+        <p class="text-[11px] text-outline mt-0.5">Economista &amp; Mtro. en Administración · CDMX, México</p>
       </div>
+      <nav aria-label="Enlaces del pie de página" class="flex flex-wrap items-center justify-center md:justify-end gap-x-5 gap-y-2 text-xs">
+        <a class="hover:text-primary transition-colors" href="https://parisramos.github.io/">Inicio</a>
+        <a class="hover:text-primary transition-colors" href="https://parisramos.github.io/gobierno/">Soluciones Gobierno</a>
+        <a class="hover:text-primary transition-colors" href="https://parisramos.github.io/negocio/">Soluciones Negocio</a>
+        <a class="hover:text-primary transition-colors" href="https://parisramos.github.io/capacidades/">Stack de Capacidades</a>
+        <a class="hover:text-primary transition-colors" href="https://parisramos.github.io/sitemap.xml">Mapa del Sitio</a>
+        <a class="hover:text-primary transition-colors font-mono text-[11px] px-2 py-0.5 rounded bg-surface-container-high border border-surface-container-high/60 text-primary flex items-center gap-1" href="https://parisramos.github.io/llms.txt" title="Documentación estructurada para buscadores de IA y LLMs">
+          <span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span>
+          <span>llms.txt</span>
+        </a>
+      </nav>
     </div>
   </footer>
 
-  <!-- SCRIPT DE NAVEGACIÓN MÓVIL Y ACCESIBILIDAD -->
-  <script>
-    (function() {
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const closeBtn = document.getElementById('mobile-menu-close');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const links = document.querySelectorAll('.mobile-link');
-
-      function openMenu() {
-        if (!mobileMenu) return;
-        mobileMenu.classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeMenu() {
-        if (!mobileMenu) return;
-        mobileMenu.classList.add('hidden');
-        document.body.style.overflow = '';
-      }
-
-      if (menuBtn) menuBtn.addEventListener('click', openMenu);
-      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
-
-      links.forEach(l => l.addEventListener('click', closeMenu));
-
-      if (mobileMenu) {
-        mobileMenu.addEventListener('click', function(e) {
-          if (e.target === mobileMenu) closeMenu();
-        });
-      }
-
-      window.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-          if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
-            closeMenu();
-          }
-          ['modal-sica', 'modal-cfdi', 'modal-img-sica', 'modal-img-cfdi'].forEach(function(id) {
-            const m = document.getElementById(id);
-            if (m && !m.classList.contains('hidden')) {
-              toggleModal(id);
-            }
-          });
-        }
-      });
-    })();
-  </script>
+  <script src="../assets/site.js"></script>
 </body>
 
 </html>

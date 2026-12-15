@@ -1,0 +1,228 @@
+:root {
+  --band-abyss: #050914;
+  --band-slate-top: #111d34;
+  --band-slate-bottom: #0d1628;
+  --band-elevated-top: #182742;
+  --band-elevated-bottom: #132038;
+
+  --accent-primary: #68dba9;
+  --accent-glow: rgba(104, 219, 169, 0.14);
+  --accent-line: rgba(104, 219, 169, 0.38);
+  --accent-progress-from: #68dba9;
+  --accent-progress-to: #89ceff;
+}
+
+body[data-accent="home"] {
+  --accent-primary: #68dba9;
+  --accent-glow: rgba(104, 219, 169, 0.14);
+  --accent-line: rgba(104, 219, 169, 0.38);
+  --accent-progress-from: #68dba9;
+  --accent-progress-to: #89ceff;
+}
+
+body[data-accent="gobierno"] {
+  --accent-primary: #68dba9;
+  --accent-glow: rgba(104, 219, 169, 0.13);
+  --accent-line: rgba(104, 219, 169, 0.35);
+  --accent-progress-from: #68dba9;
+  --accent-progress-to: #89ceff;
+}
+
+body[data-accent="negocio"] {
+  --accent-primary: #8fb0ff;
+  --accent-glow: rgba(143, 176, 255, 0.15);
+  --accent-line: rgba(143, 176, 255, 0.38);
+  --accent-progress-from: #8fb0ff;
+  --accent-progress-to: #68dba9;
+}
+
+body[data-accent="capacidades"] {
+  --accent-primary: #63c8ff;
+  --accent-glow: rgba(99, 200, 255, 0.15);
+  --accent-line: rgba(99, 200, 255, 0.38);
+  --accent-progress-from: #63c8ff;
+  --accent-progress-to: #b4c5ff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050914;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #050914;
+    color: #dae2fd;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.kpi-value {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==================== SISTEMA DE BANDAS DE SECCIÓN ==================== */
+.band-abyss {
+  background-color: var(--band-abyss);
+}
+
+.band-slate {
+  background: linear-gradient(180deg, var(--band-slate-top) 0%, var(--band-slate-bottom) 100%);
+}
+
+.band-elevated {
+  background: linear-gradient(180deg, var(--band-elevated-top) 0%, var(--band-elevated-bottom) 100%);
+}
+
+.band-divider {
+  position: relative;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.band-divider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  pointer-events: none;
+  z-index: 2;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 18%,
+    var(--accent-line) 50%,
+    rgba(255, 255, 255, 0.08) 82%,
+    transparent 100%
+  );
+}
+
+.band-hero-atmosphere {
+  position: relative;
+  overflow: hidden;
+}
+
+.band-hero-atmosphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(ellipse 75% 55% at 78% 6%, var(--accent-glow) 0%, transparent 70%),
+    radial-gradient(rgba(148, 175, 214, 0.16) 1px, transparent 1px);
+  background-size: 100% 100%, 28px 28px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.65) 70%, transparent 100%);
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.65) 70%, transparent 100%);
+}
+
+.band-hero-atmosphere > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ==================== CAPÍTULOS EDITORIALES Y TARJETAS ==================== */
+.section-chapter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #bccac0;
+}
+
+.chapter-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-weight: 700;
+  color: var(--accent-primary);
+  letter-spacing: 0.08em;
+}
+
+.chapter-rule {
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--accent-line);
+  flex-shrink: 0;
+}
+
+.chapter-label {
+  color: var(--accent-primary);
+}
+
+.card-elevated {
+  background: rgba(18, 30, 53, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 12px 32px -12px rgba(2, 6, 16, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.card-subtle {
+  background: rgba(255, 255, 255, 0.028);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ==================== BARRA DE PROGRESO DE LECTURA ==================== */
+#reading-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--accent-progress-from), var(--accent-progress-to));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
